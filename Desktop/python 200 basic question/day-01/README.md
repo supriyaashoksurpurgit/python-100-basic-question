@@ -9,8 +9,8 @@ This repository contains 200 basic Python programming questions with solutions.
 My Challenge
 
 - Total Questions: 200
-- Daily Target: 5 Questions
-- Duration: 40 Days
+- Daily Target: 2 Questions
+- Duration: 100 Days
 - Language: Python
 
 Progress Tracker
