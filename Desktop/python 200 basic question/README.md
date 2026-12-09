@@ -6,9 +6,9 @@ I am solving 200 Python questions to improve my coding, logical thinking, and pr
 
 🎯 Challenge Details
 
-- Total Questions: 200
-- Daily Target: 5 Questions
-- Duration: 40 Days
+- Total Questions: 100
+- Daily Target: minimum 2 Questions
+- Duration: one step at a time
 - Programming Language: Python
 
 📚 Day-wise Topics
