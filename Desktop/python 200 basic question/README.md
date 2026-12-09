@@ -1,4 +1,4 @@
-🐍 Python 200 Basic Questions
+🐍 Python 100 Basic Questions
 
 Welcome to my Python programming journey!
 
@@ -43,4 +43,4 @@ Day 03| 11–15| ⏳ Upcoming
 - Practise coding every day.
 - Build projects and maintain my GitHub profile.
 
-One day, five questions, continuous improvement! 💻
+One day, few questions, continuous improvement! 💻
